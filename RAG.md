@@ -2,7 +2,7 @@ PhantomEval supports evaluation of RAG methods via FlashRAG and vLLM.
 
 ## FlashRAG
 
-To generate a corpus, please follow these steps:
+FlashRAG should automatically be installed by `pip install phantom-wiki[eval]`. Assuming it's installed, please follow these steps to generate a corpus:
 
 1. To dump the corpus first run:
 ```bash
