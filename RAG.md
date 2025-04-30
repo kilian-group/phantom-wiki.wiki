@@ -12,7 +12,7 @@ SPLIT_LIST can be a single split name or a list of split names. If loading a dat
 
 This script will save the .jsonl file in `indexes/<split>` for each split in SPLIT_LIST.
 
-2. Then to index the corpus (as an example):
+2. To construct a BM25 index, please run:
 ```bash
 python -m flashrag.retriever.index_builder --retrieval_method bm25 --corpus_path /share/nikola/phantom-wiki-rag/wiki-v1-easy/corpus/depth_20_size_500_seed_1.jsonl --bm25_backend bm25s --save_dir /share/nikola/phantom-wiki-rag/wiki-v1-easy/indexes/depth_20_size_500_seed_1
 ```
