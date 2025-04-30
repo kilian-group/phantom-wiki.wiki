@@ -6,8 +6,9 @@ FlashRAG should automatically be installed by `pip install phantom-wiki[eval]`. 
 
 1. To dump the corpus first run:
 ```bash
-python examples/phantomwiki_v1/dump_pw_corpus.py
+python examples/flashrag/save_as_jsonl.py --dataset DATASET --split_list SPLIT_LIST
 ```
+SPLIT_LIST can be a single split name or a list of split names. If loading a dataset from a local directory (e.g., wiki-v1-easy), additionally pass in the `--from_local` flag.
 
 > \[!WARNING\]
 > change the path inside
