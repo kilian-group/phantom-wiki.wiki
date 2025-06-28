@@ -20,4 +20,8 @@ python -m flashrag.retriever.index_builder --retrieval_method bm25 --corpus_path
 > \[!TIP\]
 > As a convention, set SAVE_DIR to be `indexes/<split>`
 
+References:
+- https://github.com/RUC-NLPIR/FlashRAG/blob/main/docs/original_docs/reproduce_experiment.md
+- https://github.com/RUC-NLPIR/FlashRAG/blob/main/docs/original_docs/introduction_for_beginners_en.md
+
 ## vLLM
