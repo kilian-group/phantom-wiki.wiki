@@ -10,7 +10,7 @@ python examples/flashrag/save_as_jsonl.py --dataset DATASET --split_list SPLIT_L
 ```
 SPLIT_LIST can be a single split name or a list of split names. If loading a dataset from a local directory (e.g., wiki-v1-easy), additionally pass in the `--from_local` flag.
 
-This script will generate a .jsonl file at `corpus/<split>.jsonl` for each split in SPLIT_LIST.
+For each split in SPLIT_LIST, a .jsonl file will be generated at `indexes/<split>.jsonl` containing the corpus data and second .json file will be generated at `dataset/<split>.jsonl` containing the QA pairs.
 
 2. To construct a BM25 index, please run:
 ```bash
