@@ -14,11 +14,12 @@ For each split in SPLIT_LIST, a .jsonl file will be generated at `indexes/<split
 
 2. To construct a BM25 index, please run:
 ```bash
-python -m flashrag.retriever.index_builder --retrieval_method bm25 --corpus_path corpus/<split>.jsonl --bm25_backend bm25s --save_dir SAVE_DIR
+python -m flashrag.retriever.index_builder \
+    --retrieval_method bm25 \
+    --corpus_path indexes/<split>.jsonl \
+    --bm25_backend bm25s \
+    --save_dir indexes/<split>
 ```
-
-> \[!TIP\]
-> As a convention, set SAVE_DIR to be `indexes/<split>`
 
 References:
 - https://github.com/RUC-NLPIR/FlashRAG/blob/main/docs/original_docs/reproduce_experiment.md
