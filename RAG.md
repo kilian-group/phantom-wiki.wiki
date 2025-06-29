@@ -4,7 +4,7 @@ PhantomEval supports evaluation of RAG methods via FlashRAG and vLLM.
 
 FlashRAG should automatically be installed by `pip install phantom-wiki[eval]`. Assuming it's installed, please follow these steps to generate a corpus:
 
-1. To save the corpus in .jsonl format, please run:
+1. Save the corpus in .jsonl format by running:
 ```bash
 python examples/flashrag/save_as_jsonl.py --dataset DATASET --split_list SPLIT_LIST
 ```
@@ -12,7 +12,7 @@ SPLIT_LIST can be a single split name or a list of split names. If loading a dat
 
 For each split in SPLIT_LIST, a .jsonl file will be generated at `indexes/<split>.jsonl` containing the corpus data and second .json file will be generated at `dataset/<split>.jsonl` containing the QA pairs.
 
-2. To construct a BM25 index, please run:
+2. Construct a BM25 index by running:
 ```bash
 python -m flashrag.retriever.index_builder \
     --retrieval_method bm25 \
