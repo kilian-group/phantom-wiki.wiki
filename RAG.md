@@ -18,20 +18,20 @@ For each split in SPLIT_LIST, a .jsonl file will be generated at `indexes/<split
 ```bash
 python -m flashrag.retriever.index_builder \
     --retrieval_method bm25 \
-    --corpus_path indexes/<split>.jsonl \
+    --corpus_path indexes/SPLIT.jsonl \
     --bm25_backend bm25s \
-    --save_dir indexes/<split>
+    --save_dir indexes/SPLIT
 ```
 
 3. Run evaluation using phantom_eval, now specifying `--index_path` and `--corpus_path`:
 ```bash
 python -m phantom_eval \
     --server SERVER -m MODEL_NAME --inf_vllm_offline \
-    --split_list <split> \
+    --split_list SPLIT \
     --method cot-rag \
     --retrieval_method bm25 
-    --index_path indexes/<split>/bm25 
-    --corpus_path indexes/<split>.jsonl
+    --index_path indexes/SPLIT/bm25 
+    --corpus_path indexes/SPLIT.jsonl
 ```
 
 References:
