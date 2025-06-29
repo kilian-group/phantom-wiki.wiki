@@ -35,6 +35,9 @@ python -m phantom_eval \
     --output_dir OUTPUT_DIR
 ```
 
+> \[!TIP\]
+> We provide BM25 indexes for all splits in the `kilian-group/phantom-wiki-v1` dataset at https://huggingface.co/datasets/kilian-group/phantom-wiki-v1-index.
+
 References:
 - https://github.com/RUC-NLPIR/FlashRAG/blob/main/docs/original_docs/reproduce_experiment.md
 - https://github.com/RUC-NLPIR/FlashRAG/blob/main/docs/original_docs/introduction_for_beginners_en.md
