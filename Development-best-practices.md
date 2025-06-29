@@ -35,5 +35,5 @@ Accordingly specify your python environment and interpreter.
 Use the huggingface cli (see https://huggingface.co/docs/datasets/en/share#upload-an-entire-folder):
 
 ```bash
-huggingface-cli upload mlcore/phantom-wiki-v<version> OUTPUT_DIRECTORY . --repo-type dataset --commit-message="optional commit message"
+huggingface-cli upload kilian-group/phantom-wiki-v<version> OUTPUT_DIRECTORY . --repo-type dataset --commit-message="optional commit message"
 ```
