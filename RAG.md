@@ -27,11 +27,12 @@ python -m flashrag.retriever.index_builder \
 ```bash
 python -m phantom_eval \
     --server SERVER -m MODEL_NAME --inf_vllm_offline \
-    --split_list SPLIT \
+    --dataset DATASET --split_list SPLIT \
     --method cot-rag \
     --retrieval_method bm25 
     --index_path indexes/SPLIT/bm25 
     --corpus_path indexes/SPLIT.jsonl
+    --output_dir OUTPUT_DIR
 ```
 
 References:
