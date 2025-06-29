@@ -26,10 +26,8 @@ python -m flashrag.retriever.index_builder \
 3. Run evaluation using phantom_eval, now specifying `--index_path` and `--corpus_path`:
 ```bash
 python -m phantom_eval \
-    --server vllm \
-    -m meta-llama/llama-3.1-8b-instruct \
-    --inf_vllm_offline \
-    --split_list depth_20_size_50_seed_1 \
+    --server vllm -m meta-llama/llama-3.1-8b-instruct --inf_vllm_offline \
+    --split_list <split> \
     --method cot-rag \
     --retrieval_method bm25 
     --index_path indexes/<split>/bm25 
