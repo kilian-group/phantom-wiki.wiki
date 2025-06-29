@@ -23,7 +23,18 @@ python -m flashrag.retriever.index_builder \
     --save_dir indexes/<split>
 ```
 
-3. Run 
+3. Run evaluation using phantom_eval, now specifying `--index_path` and `--corpus_path`:
+```bash
+python -m phantom_eval \
+    --server vllm \
+    -m meta-llama/llama-3.1-8b-instruct \
+    --inf_vllm_offline \
+    --split_list depth_20_size_50_seed_1 \
+    --method cot-rag \
+    --retrieval_method bm25 
+    --index_path indexes/<split>/bm25 
+    --corpus_path indexes/<split>.jsonl
+```
 
 References:
 - https://github.com/RUC-NLPIR/FlashRAG/blob/main/docs/original_docs/reproduce_experiment.md
